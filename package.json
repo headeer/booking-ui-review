@@ -1,0 +1,6 @@
+{
+  "name": "booking-ui-review",
+  "private": true,
+  "scripts": { "review": "node review.cjs" },
+  "devDependencies": { "playwright": "1.61.1" }
+}
